@@ -1,8 +1,8 @@
 {
   "leetcode": {
     "solved": 753,
-    "easy": 350,
-    "medium": 362,
+    "easy": 349,
+    "medium": 363,
     "hard": 41
   },
   "gfg": {
@@ -13,5 +13,5 @@
     "hard": 29,
     "score": 2115
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
