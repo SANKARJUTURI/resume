@@ -1,17 +1,17 @@
 {
   "leetcode": {
-    "solved": 755,
-    "easy": 350,
+    "solved": 756,
+    "easy": 351,
     "medium": 363,
     "hard": 42
   },
   "gfg": {
-    "solved": 678,
+    "solved": 679,
     "basic": 15,
     "easy": 296,
     "medium": 317,
     "hard": 29,
     "score": 2115
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
