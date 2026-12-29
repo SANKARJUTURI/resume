@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 762,
+    "solved": 763,
     "easy": 354,
     "medium": 366,
-    "hard": 42
+    "hard": 43
   },
   "gfg": {
     "solved": 681,
@@ -13,5 +13,5 @@
     "hard": 29,
     "score": 2115
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
